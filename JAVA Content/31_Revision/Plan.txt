@@ -1,0 +1,44 @@
+Day 1 – Java Basics and Features
+Get introduced to Java, its core principles and why it's one of the most widely used programming languages.
+
+What is Java?
+Features of Java
+JDK, JRE and JVM
+
+Day 2 – Environment Setup and Hello World
+Install everything you need to start writing Java code and run your first program.
+
+Install JDK and Set Environment Variables
+Write Your First Java Program
+Java Program Structure & Execution Flow
+
+Day 3 – Java Syntax and Data Types
+Learn the basic building blocks of Java syntax and how to work with different data types.
+
+Basic Syntax
+Identifiers
+Data Types
+
+Day 4 – Variables and Type Casting
+Discover how Java stores data using variables and how to convert between different data types.
+
+Variables
+Literals
+Type Casting
+
+Day 5 – Operators and Input/Output
+Use Java operators to perform calculations and take user input using standard methods.
+
+Operators and Expressions
+Input/Output in Java
+
+Day 6 – Conditional and Looping Constructs
+You can add logic to your Java programs with decision-making and loops.
+
+Conditional Statements
+Loops in Java
+
+Day 7 – Mini Project: Tic-Tac-Toe Game
+Put your knowledge to the test by building a simple console-based Tic-Tac-Toe game in Java.
+Apply variables, conditionals, loops and I/O in a real-world project.
+Practice clean code formatting and logical thinking.
